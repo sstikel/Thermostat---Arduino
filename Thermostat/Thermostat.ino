@@ -147,47 +147,6 @@ void displayTemp(int tempReading, float tempCurrentCalculated) {
   delay(1000);
 }
 
-// TODO: remove
-// void displayTemp(int tempReading) {
-
-//   // OLD
-//   // // Display Temperature in C
-//   // lcd.setCursor(0, 0);
-//   // lcd.print("Temp         C  ");
-//   // lcd.setCursor(6, 0); 
-//   // lcd.print(tempC);
-
-//   // // display temp in K
-//   // lcd.setCursor(0, 1);
-//   // lcd.print("Temp         K  ");
-//   // lcd.setCursor(6, 1); 
-//   // lcd.print(tempK);
-  
-//   // delay(500);
-
-//   // Display Temperature in F
-//   // lcd.setCursor(0, 0);
-//   // lcd.print("Temp         F  ");
-//   // lcd.setCursor(6, 0); 
-//   // lcd.print(tempF);
-//   // OLD - end
-
-
-//   lcd.setCursor(0, 0);
-//   lcd.print("Temp            ");
-//   lcd.setCursor(6, 0); 
-//   lcd.print(getTempInUnits(tempReading));
-//   lcd.setCursor(13, 0); 
-//   lcd.print(tempUnitSetArr[tempUnitSet]);
-
-//   lcd.setCursor(0, 1);
-//   lcd.print("Read            ");
-//   lcd.setCursor(6, 1); 
-//   lcd.print(tempReading);
-
-//   delay(1000);
-// }
-
 void debugSerialDisplay(int tempReading) {
   // Serial.print("Status - ");
   // tempReading
